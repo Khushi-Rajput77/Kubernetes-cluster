@@ -1,0 +1,15 @@
+15m         Warning   Migrated                 virtualmachineinstance/vm-rwx              EvictionStrategy is set but vmi is not migratable; cannot migrate VMI: PVC hb-vol is not shared, live migration requires that all PVCs must be shared (using ReadWriteMany access mode)
+15m         Normal    Killing                  pod/hp-volume-qbx7b                        Stopping container hotplug-disk
+15m         Normal    SuccessfulDelete         virtualmachineinstance/vm-rwx              Deleted attachment pod hp-volume-qbx7b
+15m         Normal    SuccessfulAttachVolume   pod/virt-launcher-vm-rwx-6q49b             AttachVolume.Attach succeeded for volume "pvc-996c4594-59a0-44eb-bbac-0e0125c82d46"
+15m         Normal    SuccessfulCreate         virtualmachineinstance/vm-rwx              Created attachment pod hp-volume-6jn8p
+15m         Normal    SuccessfulCreate         virtualmachineinstance/vm-rwx              Created hotplug attachment pod hp-volume-6jn8p, for volume hb-vol
+15m         Normal    Scheduled                pod/hp-volume-6jn8p                        Successfully assigned default/hp-volume-6jn8p to ip-172-31-14-149
+15m         Normal    SuccessfulAttachVolume   pod/hp-volume-6jn8p                        AttachVolume.Attach succeeded for volume "pvc-3a8c1229-41d3-47e6-a4c9-b95b7286bfb1"
+15m         Normal    AddedInterface           pod/hp-volume-6jn8p                        Add eth0 [192.168.57.173/32] from k8s-pod-network
+15m         Normal    Pulled                   pod/hp-volume-6jn8p                        Container image "quay.io/kubevirt/virt-launcher:v1.8.3" already present on machine
+15m         Normal    Created                  pod/hp-volume-6jn8p                        Created container: hotplug-disk
+15m         Normal    Started                  pod/hp-volume-6jn8p                        Started container hotplug-disk
+15m         Normal    VolumeMountedToPod       virtualmachineinstance/vm-rwx              Volume hb-vol has been mounted in virt-launcher pod
+14m         Normal    VolumeReady              virtualmachineinstance/vm-rwx              Successfully attach hotplugged volume hb-vol to VM
+4m51s       Warning   Migrated                 virtualmachineinstance/vm-rwx              EvictionStrategy is set but vmi is not migratable; cannot migrate VMI: PVC hb-vol is not shared, live migration requires that all PVCs must be shared (using ReadWriteMany access mode)
