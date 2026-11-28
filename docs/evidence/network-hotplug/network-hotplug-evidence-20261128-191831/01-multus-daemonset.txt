@@ -1,0 +1,2 @@
+NAME             DESIRED   CURRENT   READY   UP-TO-DATE   AVAILABLE   NODE SELECTOR   AGE     CONTAINERS    IMAGES                                                 SELECTOR
+kube-multus-ds   3         3         3       3            3           <none>          9m48s   kube-multus   ghcr.io/k8snetworkplumbingwg/multus-cni:stable-thick   name=multus

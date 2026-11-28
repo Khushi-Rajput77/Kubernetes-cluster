@@ -1,0 +1,30 @@
+9m47s       Normal    Killing                  pod/virt-launcher-vm-rwx-hn8wj             Stopping container guest-console-log
+9m47s       Normal    ShuttingDown             virtualmachineinstance/vm-rwx              Signaled Graceful Shutdown
+9m44s       Normal    Deleted                  virtualmachineinstance/vm-rwx              Signaled Deletion
+9m44s       Normal    Stopped                  virtualmachineinstance/vm-rwx              The VirtualMachineInstance was shut down.
+9m44s       Normal    SuccessfulDelete         virtualmachineinstance/vm-rwx              Deleted virtual machine pod virt-launcher-vm-rwx-57lg7
+9m44s       Normal    SuccessfulDelete         virtualmachine/vm-rwx                      Stopped the virtual machine by deleting the virtual machine instance 4cc1d95c-8f72-42dd-a153-bac329490079
+9m44s       Normal    SuccessfulDelete         virtualmachineinstance/vm-rwx              Deleted attachment pod hp-volume-qbx7b
+9m41s       Normal    SuccessfulDelete         virtualmachineinstance/vm-rwx              Deleted virtual machine pod virt-launcher-vm-rwx-hn8wj
+9m41s       Normal    Scheduled                pod/virt-launcher-vm-rwx-6q49b             Successfully assigned default/virt-launcher-vm-rwx-6q49b to ip-172-31-14-149
+9m41s       Normal    SuccessfulCreate         virtualmachine/vm-rwx                      Started the virtual machine by creating the new virtual machine instance vm-rwx
+9m41s       Normal    SuccessfulCreate         virtualmachineinstance/vm-rwx              Created virtual machine pod virt-launcher-vm-rwx-6q49b
+9m40s       Normal    SuccessfulAttachVolume   pod/virt-launcher-vm-rwx-6q49b             AttachVolume.Attach succeeded for volume "pvc-996c4594-59a0-44eb-bbac-0e0125c82d46"
+9m33s       Normal    SuccessfulMountVolume    pod/virt-launcher-vm-rwx-6q49b             MapVolume.MapPodDevice succeeded for volume "pvc-996c4594-59a0-44eb-bbac-0e0125c82d46" volumeMapPath "/var/lib/kubelet/pods/00fad218-1de6-4af8-b6aa-891ff78a144a/volumeDevices/kubernetes.io~csi"
+9m33s       Normal    SuccessfulMountVolume    pod/virt-launcher-vm-rwx-6q49b             MapVolume.MapPodDevice succeeded for volume "pvc-996c4594-59a0-44eb-bbac-0e0125c82d46" globalMapPath "/var/lib/kubelet/plugins/kubernetes.io/csi/volumeDevices/pvc-996c4594-59a0-44eb-bbac-0e0125c82d46/dev"
+9m31s       Normal    Pulled                   pod/virt-launcher-vm-rwx-6q49b             Container image "quay.io/kubevirt/virt-launcher:v1.8.3" already present on machine
+9m31s       Normal    Created                  pod/virt-launcher-vm-rwx-6q49b             Created container: guest-console-log
+9m30s       Normal    Created                  pod/virt-launcher-vm-rwx-6q49b             Created container: compute
+9m30s       Normal    Started                  pod/virt-launcher-vm-rwx-6q49b             Started container compute
+9m30s       Normal    Pulled                   pod/virt-launcher-vm-rwx-6q49b             Container image "quay.io/kubevirt/virt-launcher:v1.8.3" already present on machine
+9m30s       Normal    Started                  pod/virt-launcher-vm-rwx-6q49b             Started container guest-console-log
+9m29s       Normal    SuccessfulCreate         virtualmachineinstance/vm-rwx              Created attachment pod hp-volume-6jn8p
+9m29s       Normal    SuccessfulCreate         virtualmachineinstance/vm-rwx              Created hotplug attachment pod hp-volume-6jn8p, for volume hb-vol
+9m22s       Normal    AddedInterface           pod/hp-volume-6jn8p                        Add eth0 [192.168.57.173/32] from k8s-pod-network
+9m21s       Normal    VolumeMountedToPod       virtualmachineinstance/vm-rwx              Volume hb-vol has been mounted in virt-launcher pod
+9m20s       Normal    Created                  virtualmachineinstance/vm-rwx              VirtualMachineInstance defined.
+9m20s       Normal    VolumeReady              virtualmachineinstance/vm-rwx              Successfully attach hotplugged volume hb-vol to VM
+9m19s       Normal    Started                  virtualmachineinstance/vm-rwx              VirtualMachineInstance started.
+3m28s       Warning   Migrated                 virtualmachineinstance/vm-rwx              EvictionStrategy is set but vmi is not migratable; cannot migrate VMI: PVC hb-vol is not shared, live migration requires that all PVCs must be shared (using ReadWriteMany access mode)
+3m28s       Normal    AddedInterface           pod/virt-launcher-vm-rwx-6q49b             pod [default/virt-launcher-vm-rwx-6q49b]: added interface podc0f69e19ba2 to network: vm-secondary-net
+3m28s       Normal    AddedInterface           pod/virt-launcher-vm-rwx-6q49b             Add podc0f69e19ba2 [10.250.0.10/24] from vm-secondary-net

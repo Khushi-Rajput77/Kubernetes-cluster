@@ -1,0 +1,4 @@
+NAME                   READY   STATUS    RESTARTS   AGE     IP              NODE               NOMINATED NODE   READINESS GATES
+kube-multus-ds-42m56   1/1     Running   0          9m48s   172.31.14.149   ip-172-31-14-149   <none>           <none>
+kube-multus-ds-lqrb2   1/1     Running   0          9m48s   172.31.14.250   ip-172-31-14-250   <none>           <none>
+kube-multus-ds-wzr4h   1/1     Running   0          9m48s   172.31.1.126    ip-172-31-1-126    <none>           <none>

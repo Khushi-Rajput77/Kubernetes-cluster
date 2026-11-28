@@ -1,0 +1,2 @@
+[{"masquerade":{},"name":"default"},{"bridge":{},"model":"virtio","name":"secondary"}]
+[{"name":"default","pod":{}},{"multus":{"networkName":"default/vm-secondary-net"},"name":"secondary"}]

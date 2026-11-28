@@ -1,0 +1,4 @@
+NAME                                   READY   STATUS    RESTARTS   AGE     IP               NODE               NOMINATED NODE   READINESS GATES
+dynamic-networks-controller-ds-97fmt   1/1     Running   0          3m55s   192.168.224.62   ip-172-31-14-250   <none>           <none>
+dynamic-networks-controller-ds-w4z6b   1/1     Running   0          3m55s   192.168.57.176   ip-172-31-14-149   <none>           <none>
+dynamic-networks-controller-ds-xr8qr   1/1     Running   0          3m55s   192.168.211.52   ip-172-31-1-126    <none>           <none>

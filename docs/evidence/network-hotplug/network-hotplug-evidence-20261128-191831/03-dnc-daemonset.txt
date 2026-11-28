@@ -1,0 +1,2 @@
+NAME                             DESIRED   CURRENT   READY   UP-TO-DATE   AVAILABLE   NODE SELECTOR   AGE     CONTAINERS                    IMAGES                                                                         SELECTOR
+dynamic-networks-controller-ds   3         3         3       3            3           <none>          3m55s   dynamic-networks-controller   ghcr.io/k8snetworkplumbingwg/multus-dynamic-networks-controller:latest-amd64   name=dynamic-networks-controller
