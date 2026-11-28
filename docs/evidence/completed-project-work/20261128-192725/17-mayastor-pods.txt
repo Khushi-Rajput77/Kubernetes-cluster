@@ -1,0 +1,21 @@
+NAME                                           READY   STATUS    RESTARTS         AGE     IP               NODE               NOMINATED NODE   READINESS GATES
+openebs-agent-core-7bb979bd94-4ktzk            2/2     Running   2 (3h24m ago)    15h     192.168.211.48   ip-172-31-1-126    <none>           <none>
+openebs-agent-ha-node-g5hlj                    1/1     Running   4 (3h23m ago)    19d     172.31.14.149    ip-172-31-14-149   <none>           <none>
+openebs-agent-ha-node-n4zcd                    1/1     Running   7 (3h24m ago)    38d     172.31.14.250    ip-172-31-14-250   <none>           <none>
+openebs-agent-ha-node-w5lfz                    1/1     Running   7 (3h24m ago)    38d     172.31.1.126     ip-172-31-1-126    <none>           <none>
+openebs-api-rest-5b57d7d88d-qjnt5              1/1     Running   0                3h23m   192.168.224.54   ip-172-31-14-250   <none>           <none>
+openebs-csi-controller-6954c6bd6-hprk8         6/6     Running   6 (3h24m ago)    15h     172.31.1.126     ip-172-31-1-126    <none>           <none>
+openebs-csi-node-pnf7c                         2/2     Running   16 (3h24m ago)   38d     172.31.14.250    ip-172-31-14-250   <none>           <none>
+openebs-csi-node-wc29b                         2/2     Running   24 (3h23m ago)   38d     172.31.1.126     ip-172-31-1-126    <none>           <none>
+openebs-csi-node-xtt49                         2/2     Running   18 (3h23m ago)   19d     172.31.14.149    ip-172-31-14-149   <none>           <none>
+openebs-etcd-0                                 1/1     Running   5 (3h23m ago)    19d     192.168.57.149   ip-172-31-14-149   <none>           <none>
+openebs-etcd-1                                 0/1     Pending   0                18m     <none>           <none>             <none>           <none>
+openebs-etcd-2                                 1/1     Running   4 (3h24m ago)    19d     192.168.211.42   ip-172-31-1-126    <none>           <none>
+openebs-io-engine-hq889                        2/2     Running   8 (3h23m ago)    19d     172.31.14.149    ip-172-31-14-149   <none>           <none>
+openebs-io-engine-kfqjp                        2/2     Running   14 (3h24m ago)   38d     172.31.1.126     ip-172-31-1-126    <none>           <none>
+openebs-io-engine-npbw2                        2/2     Running   14 (3h24m ago)   38d     172.31.14.250    ip-172-31-14-250   <none>           <none>
+openebs-localpv-provisioner-5df4b6bc5b-m9xf4   1/1     Running   1 (3h24m ago)    15h     192.168.211.56   ip-172-31-1-126    <none>           <none>
+openebs-nats-0                                 3/3     Running   12 (3h24m ago)   19d     192.168.211.37   ip-172-31-1-126    <none>           <none>
+openebs-nats-1                                 3/3     Running   12 (3h23m ago)   19d     192.168.57.163   ip-172-31-14-149   <none>           <none>
+openebs-nats-2                                 3/3     Running   22 (3h24m ago)   38d     192.168.224.38   ip-172-31-14-250   <none>           <none>
+openebs-operator-diskpool-bf65bb688-l289h      1/1     Running   0                3h23m   192.168.224.60   ip-172-31-14-250   <none>           <none>

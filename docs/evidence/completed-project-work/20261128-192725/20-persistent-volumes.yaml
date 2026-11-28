@@ -1,0 +1,363 @@
+apiVersion: v1
+items:
+- apiVersion: v1
+  kind: PersistentVolume
+  metadata:
+    annotations:
+      pv.kubernetes.io/provisioned-by: io.openebs.csi-mayastor
+      volume.kubernetes.io/provisioner-deletion-secret-name: ""
+      volume.kubernetes.io/provisioner-deletion-secret-namespace: ""
+    creationTimestamp: "2026-11-09T06:05:43Z"
+    finalizers:
+    - external-provisioner.volume.kubernetes.io/finalizer
+    - kubernetes.io/pv-protection
+    - external-attacher/io-openebs-csi-mayastor
+    name: pvc-3a8c1229-41d3-47e6-a4c9-b95b7286bfb1
+    resourceVersion: "75510"
+    uid: 9608b8ad-273d-47a8-83ce-e3d861c2ee37
+  spec:
+    accessModes:
+    - ReadWriteOnce
+    capacity:
+      storage: 2Gi
+    claimRef:
+      apiVersion: v1
+      kind: PersistentVolumeClaim
+      name: hb-vol
+      namespace: default
+      resourceVersion: "75483"
+      uid: 3a8c1229-41d3-47e6-a4c9-b95b7286bfb1
+    csi:
+      driver: io.openebs.csi-mayastor
+      fsType: ext4
+      volumeAttributes:
+        csi.storage.k8s.io/pv/name: pvc-3a8c1229-41d3-47e6-a4c9-b95b7286bfb1
+        csi.storage.k8s.io/pvc/name: hb-vol
+        csi.storage.k8s.io/pvc/namespace: default
+        protocol: nvmf
+        repl: "3"
+        storage.kubernetes.io/csiProvisionerIdentity: 1794201638617-6997-io.openebs.csi-mayastor
+        thin: "true"
+      volumeHandle: 3a8c1229-41d3-47e6-a4c9-b95b7286bfb1
+    nodeAffinity:
+      required:
+        nodeSelectorTerms:
+        - matchExpressions:
+          - key: openebs.io/csi-node
+            operator: In
+            values:
+            - mayastor
+    persistentVolumeReclaimPolicy: Delete
+    storageClassName: mayastor-3
+    volumeMode: Filesystem
+  status:
+    lastPhaseTransitionTime: "2026-11-09T06:05:43Z"
+    phase: Bound
+- apiVersion: v1
+  kind: PersistentVolume
+  metadata:
+    annotations:
+      pv.kubernetes.io/provisioned-by: openebs.io/local
+    creationTimestamp: "2026-10-21T09:07:49Z"
+    finalizers:
+    - kubernetes.io/pv-protection
+    labels:
+      openebs.io/cas-type: local-hostpath
+    name: pvc-59713351-7bcc-457d-86f3-0e48a41d7754
+    resourceVersion: "23751"
+    uid: 535da6c5-ee91-41ca-9152-d469de9a269c
+  spec:
+    accessModes:
+    - ReadWriteOnce
+    capacity:
+      storage: 2Gi
+    claimRef:
+      apiVersion: v1
+      kind: PersistentVolumeClaim
+      name: export-openebs-minio-1
+      namespace: openebs
+      resourceVersion: "23044"
+      uid: 59713351-7bcc-457d-86f3-0e48a41d7754
+    local:
+      fsType: ""
+      path: /var/local/openebs/localpv-hostpath/minio/pvc-59713351-7bcc-457d-86f3-0e48a41d7754
+    nodeAffinity:
+      required:
+        nodeSelectorTerms:
+        - matchExpressions:
+          - key: kubernetes.io/hostname
+            operator: In
+            values:
+            - ip-172-31-14-149
+    persistentVolumeReclaimPolicy: Delete
+    storageClassName: openebs-minio-localpv
+    volumeMode: Filesystem
+  status:
+    lastPhaseTransitionTime: "2026-10-21T09:07:49Z"
+    phase: Bound
+- apiVersion: v1
+  kind: PersistentVolume
+  metadata:
+    annotations:
+      pv.kubernetes.io/provisioned-by: openebs.io/local
+    creationTimestamp: "2026-10-21T09:07:49Z"
+    finalizers:
+    - kubernetes.io/pv-protection
+    labels:
+      openebs.io/cas-type: local-hostpath
+    name: pvc-7c40c220-8b61-4952-93bf-1e48a5a5ca06
+    resourceVersion: "23746"
+    uid: 5f68de2b-930e-46a0-a4eb-d0824805ae89
+  spec:
+    accessModes:
+    - ReadWriteOnce
+    capacity:
+      storage: 2Gi
+    claimRef:
+      apiVersion: v1
+      kind: PersistentVolumeClaim
+      name: export-openebs-minio-0
+      namespace: openebs
+      resourceVersion: "23019"
+      uid: 7c40c220-8b61-4952-93bf-1e48a5a5ca06
+    local:
+      fsType: ""
+      path: /var/local/openebs/localpv-hostpath/minio/pvc-7c40c220-8b61-4952-93bf-1e48a5a5ca06
+    nodeAffinity:
+      required:
+        nodeSelectorTerms:
+        - matchExpressions:
+          - key: kubernetes.io/hostname
+            operator: In
+            values:
+            - ip-172-31-14-250
+    persistentVolumeReclaimPolicy: Delete
+    storageClassName: openebs-minio-localpv
+    volumeMode: Filesystem
+  status:
+    lastPhaseTransitionTime: "2026-10-21T09:07:49Z"
+    phase: Bound
+- apiVersion: v1
+  kind: PersistentVolume
+  metadata:
+    annotations:
+      pv.kubernetes.io/provisioned-by: openebs.io/local
+    creationTimestamp: "2026-10-21T09:07:46Z"
+    finalizers:
+    - kubernetes.io/pv-protection
+    labels:
+      openebs.io/cas-type: local-hostpath
+    name: pvc-8fe28703-3841-4815-b7fc-21916e30539d
+    resourceVersion: "23636"
+    uid: a14ca4f3-6cf9-462c-a47c-3b6ee72a111e
+  spec:
+    accessModes:
+    - ReadWriteOnce
+    capacity:
+      storage: 2Gi
+    claimRef:
+      apiVersion: v1
+      kind: PersistentVolumeClaim
+      name: data-openebs-etcd-2
+      namespace: openebs
+      resourceVersion: "23043"
+      uid: 8fe28703-3841-4815-b7fc-21916e30539d
+    local:
+      fsType: ""
+      path: /var/local/openebs/localpv-hostpath/etcd/pvc-8fe28703-3841-4815-b7fc-21916e30539d
+    nodeAffinity:
+      required:
+        nodeSelectorTerms:
+        - matchExpressions:
+          - key: kubernetes.io/hostname
+            operator: In
+            values:
+            - ip-172-31-1-126
+    persistentVolumeReclaimPolicy: Delete
+    storageClassName: mayastor-etcd-localpv
+    volumeMode: Filesystem
+  status:
+    lastPhaseTransitionTime: "2026-10-21T09:07:46Z"
+    phase: Bound
+- apiVersion: v1
+  kind: PersistentVolume
+  metadata:
+    annotations:
+      pv.kubernetes.io/provisioned-by: io.openebs.csi-mayastor
+      volume.kubernetes.io/provisioner-deletion-secret-name: ""
+      volume.kubernetes.io/provisioner-deletion-secret-namespace: ""
+    creationTimestamp: "2026-11-09T13:30:52Z"
+    finalizers:
+    - external-provisioner.volume.kubernetes.io/finalizer
+    - kubernetes.io/pv-protection
+    - external-attacher/io-openebs-csi-mayastor
+    name: pvc-996c4594-59a0-44eb-bbac-0e0125c82d46
+    resourceVersion: "121265"
+    uid: c948ac4f-00e4-4b8d-8f09-cb02eac34242
+  spec:
+    accessModes:
+    - ReadWriteMany
+    capacity:
+      storage: 8Gi
+    claimRef:
+      apiVersion: v1
+      kind: PersistentVolumeClaim
+      name: ubuntu-rwx-block
+      namespace: default
+      resourceVersion: "121232"
+      uid: 996c4594-59a0-44eb-bbac-0e0125c82d46
+    csi:
+      driver: io.openebs.csi-mayastor
+      volumeAttributes:
+        csi.storage.k8s.io/pv/name: pvc-996c4594-59a0-44eb-bbac-0e0125c82d46
+        csi.storage.k8s.io/pvc/name: ubuntu-rwx-block
+        csi.storage.k8s.io/pvc/namespace: default
+        protocol: nvmf
+        repl: "2"
+        rwxBlock: "true"
+        storage.kubernetes.io/csiProvisionerIdentity: 1794226706478-3659-io.openebs.csi-mayastor
+        thin: "true"
+      volumeHandle: 996c4594-59a0-44eb-bbac-0e0125c82d46
+    nodeAffinity:
+      required:
+        nodeSelectorTerms:
+        - matchExpressions:
+          - key: openebs.io/csi-node
+            operator: In
+            values:
+            - mayastor
+    persistentVolumeReclaimPolicy: Delete
+    storageClassName: mayastor-rwx-block
+    volumeMode: Block
+  status:
+    lastPhaseTransitionTime: "2026-11-09T13:30:52Z"
+    phase: Bound
+- apiVersion: v1
+  kind: PersistentVolume
+  metadata:
+    annotations:
+      pv.kubernetes.io/provisioned-by: openebs.io/local
+    creationTimestamp: "2026-10-21T09:07:47Z"
+    finalizers:
+    - kubernetes.io/pv-protection
+    labels:
+      openebs.io/cas-type: local-hostpath
+    name: pvc-a250bc72-404a-4ead-b4ea-2524e40d8d99
+    resourceVersion: "23686"
+    uid: e413594d-490b-4181-8973-c39e5896156e
+  spec:
+    accessModes:
+    - ReadWriteOnce
+    capacity:
+      storage: 2Gi
+    claimRef:
+      apiVersion: v1
+      kind: PersistentVolumeClaim
+      name: data-openebs-etcd-1
+      namespace: openebs
+      resourceVersion: "23048"
+      uid: a250bc72-404a-4ead-b4ea-2524e40d8d99
+    local:
+      fsType: ""
+      path: /var/local/openebs/localpv-hostpath/etcd/pvc-a250bc72-404a-4ead-b4ea-2524e40d8d99
+    nodeAffinity:
+      required:
+        nodeSelectorTerms:
+        - matchExpressions:
+          - key: kubernetes.io/hostname
+            operator: In
+            values:
+            - ip-172-31-14-250
+    persistentVolumeReclaimPolicy: Delete
+    storageClassName: mayastor-etcd-localpv
+    volumeMode: Filesystem
+  status:
+    lastPhaseTransitionTime: "2026-10-21T09:07:47Z"
+    phase: Bound
+- apiVersion: v1
+  kind: PersistentVolume
+  metadata:
+    annotations:
+      pv.kubernetes.io/provisioned-by: openebs.io/local
+    creationTimestamp: "2026-10-21T09:07:52Z"
+    finalizers:
+    - kubernetes.io/pv-protection
+    labels:
+      openebs.io/cas-type: local-hostpath
+    name: pvc-cd741e42-bc31-4afe-8252-f6d518bdbe48
+    resourceVersion: "23840"
+    uid: 5c1dd463-1706-452b-8e21-2c268dc5ec9e
+  spec:
+    accessModes:
+    - ReadWriteOnce
+    capacity:
+      storage: 2Gi
+    claimRef:
+      apiVersion: v1
+      kind: PersistentVolumeClaim
+      name: export-openebs-minio-2
+      namespace: openebs
+      resourceVersion: "23047"
+      uid: cd741e42-bc31-4afe-8252-f6d518bdbe48
+    local:
+      fsType: ""
+      path: /var/local/openebs/localpv-hostpath/minio/pvc-cd741e42-bc31-4afe-8252-f6d518bdbe48
+    nodeAffinity:
+      required:
+        nodeSelectorTerms:
+        - matchExpressions:
+          - key: kubernetes.io/hostname
+            operator: In
+            values:
+            - ip-172-31-1-126
+    persistentVolumeReclaimPolicy: Delete
+    storageClassName: openebs-minio-localpv
+    volumeMode: Filesystem
+  status:
+    lastPhaseTransitionTime: "2026-10-21T09:07:52Z"
+    phase: Bound
+- apiVersion: v1
+  kind: PersistentVolume
+  metadata:
+    annotations:
+      pv.kubernetes.io/provisioned-by: openebs.io/local
+    creationTimestamp: "2026-10-21T09:07:52Z"
+    finalizers:
+    - kubernetes.io/pv-protection
+    labels:
+      openebs.io/cas-type: local-hostpath
+    name: pvc-e6280512-b197-41b3-a5bb-2a101cb0889b
+    resourceVersion: "23820"
+    uid: ff86e761-d88c-4241-b0c6-70b2065982e4
+  spec:
+    accessModes:
+    - ReadWriteOnce
+    capacity:
+      storage: 2Gi
+    claimRef:
+      apiVersion: v1
+      kind: PersistentVolumeClaim
+      name: data-openebs-etcd-0
+      namespace: openebs
+      resourceVersion: "23000"
+      uid: e6280512-b197-41b3-a5bb-2a101cb0889b
+    local:
+      fsType: ""
+      path: /var/local/openebs/localpv-hostpath/etcd/pvc-e6280512-b197-41b3-a5bb-2a101cb0889b
+    nodeAffinity:
+      required:
+        nodeSelectorTerms:
+        - matchExpressions:
+          - key: kubernetes.io/hostname
+            operator: In
+            values:
+            - ip-172-31-14-149
+    persistentVolumeReclaimPolicy: Delete
+    storageClassName: mayastor-etcd-localpv
+    volumeMode: Filesystem
+  status:
+    lastPhaseTransitionTime: "2026-10-21T09:07:52Z"
+    phase: Bound
+kind: List
+metadata:
+  resourceVersion: ""

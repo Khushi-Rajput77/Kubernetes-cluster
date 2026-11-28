@@ -1,0 +1,28 @@
+VM: vm-rwx
+
+CPU configuration:
+{
+  "cores": 1,
+  "maxSockets": 2,
+  "model": "host-model",
+  "sockets": 2
+}
+
+Memory configuration:
+{
+  "guest": "2Gi",
+  "maxGuest": "2Gi"
+}
+
+Current CPU topology:
+{
+  "cores": 1,
+  "sockets": 2
+}
+
+Guest memory status:
+{
+  "guestAtBoot": "2Gi",
+  "guestCurrent": "2Gi",
+  "guestRequested": "2Gi"
+}

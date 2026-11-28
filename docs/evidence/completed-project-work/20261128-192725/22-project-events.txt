@@ -1,0 +1,105 @@
+NAMESPACE     LAST SEEN   TYPE      REASON                   OBJECT                                     MESSAGE
+default       21m         Normal    Pulling                  pod/node-debugger-ip-172-31-14-149-8st49   Pulling image "busybox:1.36"
+default       21m         Normal    Pulling                  pod/node-debugger-ip-172-31-1-126-5tq5d    Pulling image "busybox:1.36"
+default       21m         Normal    Pulled                   pod/node-debugger-ip-172-31-1-126-5tq5d    Successfully pulled image "busybox:1.36" in 3.371s (3.371s including waiting). Image size: 2217006 bytes.
+default       21m         Normal    Started                  pod/node-debugger-ip-172-31-14-149-8st49   Started container debugger
+default       21m         Normal    Created                  pod/node-debugger-ip-172-31-14-149-8st49   Created container: debugger
+default       21m         Normal    Pulled                   pod/node-debugger-ip-172-31-14-149-8st49   Successfully pulled image "busybox:1.36" in 3.225s (3.225s including waiting). Image size: 2217006 bytes.
+default       21m         Normal    Started                  pod/node-debugger-ip-172-31-1-126-5tq5d    Started container debugger
+default       21m         Normal    Created                  pod/node-debugger-ip-172-31-1-126-5tq5d    Created container: debugger
+openebs       18m         Normal    Preempted                pod/openebs-etcd-1                         Preempted by pod fed8d603-02de-4f8e-ade9-b9020d432f4d on node ip-172-31-14-250
+openebs       18m         Normal    Killing                  pod/openebs-etcd-1                         Stopping container etcd
+kube-system   18m         Normal    SuccessfulCreate         daemonset/kube-multus-ds                   Created pod: kube-multus-ds-42m56
+kube-system   18m         Normal    SuccessfulCreate         daemonset/kube-multus-ds                   Created pod: kube-multus-ds-wzr4h
+default       18m         Warning   Migrated                 virtualmachineinstance/vm-rwx              EvictionStrategy is set but vmi is not migratable; cannot migrate VMI: PVC hb-vol is not shared, live migration requires that all PVCs must be shared (using ReadWriteMany access mode)
+kube-system   18m         Normal    Scheduled                pod/kube-multus-ds-42m56                   Successfully assigned kube-system/kube-multus-ds-42m56 to ip-172-31-14-149
+kube-system   18m         Normal    Pulling                  pod/kube-multus-ds-42m56                   Pulling image "ghcr.io/k8snetworkplumbingwg/multus-cni:stable-thick"
+kube-system   18m         Normal    SuccessfulCreate         daemonset/kube-multus-ds                   Created pod: kube-multus-ds-lqrb2
+default       18m         Normal    Preempted                pod/virt-launcher-vm-rwx-hn8wj             Preempted by pod e480b029-a8c5-4c67-83d1-dfa880f6745f on node ip-172-31-1-126
+kube-system   18m         Warning   FailedScheduling         pod/kube-multus-ds-wzr4h                   0/3 nodes are available: 1 Insufficient cpu, 2 node(s) didn't satisfy plugin(s) [NodeAffinity].
+kube-system   18m         Warning   FailedScheduling         pod/kube-multus-ds-lqrb2                   0/3 nodes are available: 1 Insufficient cpu, 2 node(s) didn't satisfy plugin(s) [NodeAffinity].
+default       18m         Normal    Killing                  pod/virt-launcher-vm-rwx-hn8wj             Stopping container guest-console-log
+default       18m         Normal    ShuttingDown             virtualmachineinstance/vm-rwx              Signaled Graceful Shutdown
+default       18m         Normal    Killing                  pod/virt-launcher-vm-rwx-hn8wj             Stopping container compute
+kube-system   18m         Warning   FailedScheduling         pod/kube-multus-ds-wzr4h                   0/3 nodes are available: 1 Insufficient cpu, 2 node(s) didn't satisfy plugin(s) [NodeAffinity NodeResourcesFit]. preemption: not eligible due to a terminating pod on the nominated node.
+default       18m         Normal    SuccessfulDelete         virtualmachineinstance/vm-rwx              Deleted virtual machine pod virt-launcher-vm-rwx-57lg7
+default       18m         Normal    SuccessfulDelete         virtualmachine/vm-rwx                      Stopped the virtual machine by deleting the virtual machine instance 4cc1d95c-8f72-42dd-a153-bac329490079
+default       18m         Normal    SuccessfulDelete         virtualmachineinstance/vm-rwx              Deleted attachment pod hp-volume-qbx7b
+default       18m         Normal    Deleted                  virtualmachineinstance/vm-rwx              Signaled Deletion
+default       18m         Normal    Killing                  pod/hp-volume-qbx7b                        Stopping container hotplug-disk
+default       18m         Normal    Stopped                  virtualmachineinstance/vm-rwx              The VirtualMachineInstance was shut down.
+openebs       18m         Warning   Unhealthy                pod/openebs-etcd-1                         Readiness probe failed: command timed out: "/opt/bitnami/scripts/etcd/healthcheck.sh" timed out after 5s
+kube-system   18m         Normal    Scheduled                pod/kube-multus-ds-wzr4h                   Successfully assigned kube-system/kube-multus-ds-wzr4h to ip-172-31-1-126
+kube-system   18m         Warning   FailedScheduling         pod/kube-multus-ds-lqrb2                   0/3 nodes are available: 1 Insufficient cpu, 2 node(s) didn't satisfy plugin(s) [NodeAffinity NodeResourcesFit]. preemption: not eligible due to a terminating pod on the nominated node.
+kube-system   18m         Normal    Pulling                  pod/kube-multus-ds-wzr4h                   Pulling image "ghcr.io/k8snetworkplumbingwg/multus-cni:stable-thick"
+default       18m         Normal    SuccessfulDelete         virtualmachineinstance/vm-rwx              Deleted virtual machine pod virt-launcher-vm-rwx-hn8wj
+default       18m         Normal    SuccessfulCreate         virtualmachine/vm-rwx                      Started the virtual machine by creating the new virtual machine instance vm-rwx
+default       18m         Normal    SuccessfulCreate         virtualmachineinstance/vm-rwx              Created virtual machine pod virt-launcher-vm-rwx-6q49b
+default       18m         Normal    Scheduled                pod/virt-launcher-vm-rwx-6q49b             Successfully assigned default/virt-launcher-vm-rwx-6q49b to ip-172-31-14-149
+default       18m         Normal    SuccessfulAttachVolume   pod/virt-launcher-vm-rwx-6q49b             AttachVolume.Attach succeeded for volume "pvc-996c4594-59a0-44eb-bbac-0e0125c82d46"
+openebs       18m         Normal    SuccessfulCreate         statefulset/openebs-etcd                   create Pod openebs-etcd-1 in StatefulSet openebs-etcd successful
+kube-system   18m         Normal    Scheduled                pod/kube-multus-ds-lqrb2                   Successfully assigned kube-system/kube-multus-ds-lqrb2 to ip-172-31-14-250
+kube-system   18m         Normal    Pulling                  pod/kube-multus-ds-lqrb2                   Pulling image "ghcr.io/k8snetworkplumbingwg/multus-cni:stable-thick"
+kube-system   18m         Normal    Started                  pod/kube-multus-ds-wzr4h                   Started container install-multus-binary
+kube-system   18m         Normal    Pulled                   pod/kube-multus-ds-42m56                   Successfully pulled image "ghcr.io/k8snetworkplumbingwg/multus-cni:stable-thick" in 14.708s (14.708s including waiting). Image size: 187937853 bytes.
+kube-system   18m         Normal    Started                  pod/kube-multus-ds-42m56                   Started container install-multus-binary
+kube-system   18m         Normal    Created                  pod/kube-multus-ds-wzr4h                   Created container: install-multus-binary
+kube-system   18m         Normal    Pulled                   pod/kube-multus-ds-wzr4h                   Successfully pulled image "ghcr.io/k8snetworkplumbingwg/multus-cni:stable-thick" in 7.742s (7.742s including waiting). Image size: 187937853 bytes.
+kube-system   18m         Normal    Started                  pod/kube-multus-ds-lqrb2                   Started container install-multus-binary
+kube-system   18m         Normal    Created                  pod/kube-multus-ds-lqrb2                   Created container: install-multus-binary
+kube-system   18m         Normal    Pulled                   pod/kube-multus-ds-lqrb2                   Successfully pulled image "ghcr.io/k8snetworkplumbingwg/multus-cni:stable-thick" in 6.355s (6.355s including waiting). Image size: 187937853 bytes.
+kube-system   18m         Normal    Created                  pod/kube-multus-ds-42m56                   Created container: install-multus-binary
+default       18m         Normal    SuccessfulMountVolume    pod/virt-launcher-vm-rwx-6q49b             MapVolume.MapPodDevice succeeded for volume "pvc-996c4594-59a0-44eb-bbac-0e0125c82d46" globalMapPath "/var/lib/kubelet/plugins/kubernetes.io/csi/volumeDevices/pvc-996c4594-59a0-44eb-bbac-0e0125c82d46/dev"
+default       18m         Normal    SuccessfulMountVolume    pod/virt-launcher-vm-rwx-6q49b             MapVolume.MapPodDevice succeeded for volume "pvc-996c4594-59a0-44eb-bbac-0e0125c82d46" volumeMapPath "/var/lib/kubelet/pods/00fad218-1de6-4af8-b6aa-891ff78a144a/volumeDevices/kubernetes.io~csi"
+kube-system   18m         Normal    Pulled                   pod/kube-multus-ds-lqrb2                   Container image "ghcr.io/k8snetworkplumbingwg/multus-cni:stable-thick" already present on machine
+default       18m         Normal    Pulled                   pod/virt-launcher-vm-rwx-6q49b             Container image "quay.io/kubevirt/virt-launcher:v1.8.3" already present on machine
+default       18m         Normal    Created                  pod/virt-launcher-vm-rwx-6q49b             Created container: guest-console-log
+default       18m         Normal    Started                  pod/virt-launcher-vm-rwx-6q49b             Started container compute
+kube-system   18m         Normal    Pulled                   pod/kube-multus-ds-42m56                   Container image "ghcr.io/k8snetworkplumbingwg/multus-cni:stable-thick" already present on machine
+kube-system   18m         Normal    Started                  pod/kube-multus-ds-42m56                   Started container kube-multus
+kube-system   18m         Normal    Started                  pod/kube-multus-ds-wzr4h                   Started container kube-multus
+kube-system   18m         Normal    Created                  pod/kube-multus-ds-lqrb2                   Created container: kube-multus
+kube-system   18m         Normal    Started                  pod/kube-multus-ds-lqrb2                   Started container kube-multus
+default       18m         Normal    Started                  pod/virt-launcher-vm-rwx-6q49b             Started container guest-console-log
+kube-system   18m         Normal    Created                  pod/kube-multus-ds-wzr4h                   Created container: kube-multus
+kube-system   18m         Normal    Pulled                   pod/kube-multus-ds-wzr4h                   Container image "ghcr.io/k8snetworkplumbingwg/multus-cni:stable-thick" already present on machine
+default       18m         Normal    Pulled                   pod/virt-launcher-vm-rwx-6q49b             Container image "quay.io/kubevirt/virt-launcher:v1.8.3" already present on machine
+default       18m         Normal    Created                  pod/virt-launcher-vm-rwx-6q49b             Created container: compute
+kube-system   18m         Normal    Created                  pod/kube-multus-ds-42m56                   Created container: kube-multus
+default       18m         Normal    SuccessfulCreate         virtualmachineinstance/vm-rwx              Created hotplug attachment pod hp-volume-6jn8p, for volume hb-vol
+default       18m         Normal    Scheduled                pod/hp-volume-6jn8p                        Successfully assigned default/hp-volume-6jn8p to ip-172-31-14-149
+default       18m         Normal    SuccessfulCreate         virtualmachineinstance/vm-rwx              Created attachment pod hp-volume-6jn8p
+default       18m         Normal    SuccessfulAttachVolume   pod/hp-volume-6jn8p                        AttachVolume.Attach succeeded for volume "pvc-3a8c1229-41d3-47e6-a4c9-b95b7286bfb1"
+default       18m         Normal    AddedInterface           pod/hp-volume-6jn8p                        Add eth0 [192.168.57.173/32] from k8s-pod-network
+default       18m         Normal    Pulled                   pod/hp-volume-6jn8p                        Container image "quay.io/kubevirt/virt-launcher:v1.8.3" already present on machine
+default       18m         Normal    VolumeMountedToPod       virtualmachineinstance/vm-rwx              Volume hb-vol has been mounted in virt-launcher pod
+default       18m         Normal    Started                  pod/hp-volume-6jn8p                        Started container hotplug-disk
+default       18m         Normal    Created                  pod/hp-volume-6jn8p                        Created container: hotplug-disk
+default       18m         Normal    Created                  virtualmachineinstance/vm-rwx              VirtualMachineInstance defined.
+default       18m         Normal    VolumeReady              virtualmachineinstance/vm-rwx              Successfully attach hotplugged volume hb-vol to VM
+default       18m         Normal    Started                  virtualmachineinstance/vm-rwx              VirtualMachineInstance started.
+kube-system   12m         Normal    Scheduled                pod/dynamic-networks-controller-ds-w4z6b   Successfully assigned kube-system/dynamic-networks-controller-ds-w4z6b to ip-172-31-14-149
+kube-system   12m         Normal    SuccessfulCreate         daemonset/dynamic-networks-controller-ds   Created pod: dynamic-networks-controller-ds-97fmt
+kube-system   12m         Normal    SuccessfulCreate         daemonset/dynamic-networks-controller-ds   Created pod: dynamic-networks-controller-ds-w4z6b
+kube-system   12m         Normal    Scheduled                pod/dynamic-networks-controller-ds-xr8qr   Successfully assigned kube-system/dynamic-networks-controller-ds-xr8qr to ip-172-31-1-126
+kube-system   12m         Normal    SuccessfulCreate         daemonset/dynamic-networks-controller-ds   Created pod: dynamic-networks-controller-ds-xr8qr
+kube-system   12m         Normal    Scheduled                pod/dynamic-networks-controller-ds-97fmt   Successfully assigned kube-system/dynamic-networks-controller-ds-97fmt to ip-172-31-14-250
+kube-system   12m         Normal    Pulling                  pod/dynamic-networks-controller-ds-w4z6b   Pulling image "ghcr.io/k8snetworkplumbingwg/multus-dynamic-networks-controller:latest-amd64"
+kube-system   12m         Normal    Pulling                  pod/dynamic-networks-controller-ds-97fmt   Pulling image "ghcr.io/k8snetworkplumbingwg/multus-dynamic-networks-controller:latest-amd64"
+kube-system   12m         Normal    AddedInterface           pod/dynamic-networks-controller-ds-97fmt   Add eth0 [192.168.224.62/32] from k8s-pod-network
+kube-system   12m         Normal    AddedInterface           pod/dynamic-networks-controller-ds-w4z6b   Add eth0 [192.168.57.176/32] from k8s-pod-network
+kube-system   12m         Normal    AddedInterface           pod/dynamic-networks-controller-ds-xr8qr   Add eth0 [192.168.211.52/32] from k8s-pod-network
+kube-system   12m         Normal    Pulling                  pod/dynamic-networks-controller-ds-xr8qr   Pulling image "ghcr.io/k8snetworkplumbingwg/multus-dynamic-networks-controller:latest-amd64"
+kube-system   12m         Normal    Created                  pod/dynamic-networks-controller-ds-97fmt   Created container: dynamic-networks-controller
+kube-system   12m         Normal    Started                  pod/dynamic-networks-controller-ds-xr8qr   Started container dynamic-networks-controller
+kube-system   12m         Normal    Created                  pod/dynamic-networks-controller-ds-xr8qr   Created container: dynamic-networks-controller
+kube-system   12m         Normal    Pulled                   pod/dynamic-networks-controller-ds-xr8qr   Successfully pulled image "ghcr.io/k8snetworkplumbingwg/multus-dynamic-networks-controller:latest-amd64" in 7.698s (7.698s including waiting). Image size: 65674086 bytes.
+kube-system   12m         Normal    Started                  pod/dynamic-networks-controller-ds-w4z6b   Started container dynamic-networks-controller
+kube-system   12m         Normal    Created                  pod/dynamic-networks-controller-ds-w4z6b   Created container: dynamic-networks-controller
+kube-system   12m         Normal    Pulled                   pod/dynamic-networks-controller-ds-w4z6b   Successfully pulled image "ghcr.io/k8snetworkplumbingwg/multus-dynamic-networks-controller:latest-amd64" in 7.752s (7.752s including waiting). Image size: 65674086 bytes.
+kube-system   12m         Normal    Started                  pod/dynamic-networks-controller-ds-97fmt   Started container dynamic-networks-controller
+kube-system   12m         Normal    Pulled                   pod/dynamic-networks-controller-ds-97fmt   Successfully pulled image "ghcr.io/k8snetworkplumbingwg/multus-dynamic-networks-controller:latest-amd64" in 7.712s (7.712s including waiting). Image size: 65674086 bytes.
+default       12m         Normal    AddedInterface           pod/virt-launcher-vm-rwx-6q49b             pod [default/virt-launcher-vm-rwx-6q49b]: added interface podc0f69e19ba2 to network: vm-secondary-net
+default       12m         Normal    AddedInterface           pod/virt-launcher-vm-rwx-6q49b             Add podc0f69e19ba2 [10.250.0.10/24] from vm-secondary-net
+openebs       3m9s        Warning   FailedScheduling         pod/openebs-etcd-1                         0/3 nodes are available: 1 node(s) didn't match PersistentVolume's node affinity, 2 Insufficient cpu. preemption: 0/3 nodes are available: 1 Preemption is not helpful for scheduling, 2 No preemption victims found for incoming pod.
+default       3m6s        Warning   Migrated                 virtualmachineinstance/vm-rwx              EvictionStrategy is set but vmi is not migratable; cannot migrate VMI: PVC hb-vol is not shared, live migration requires that all PVCs must be shared (using ReadWriteMany access mode)

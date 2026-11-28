@@ -1,0 +1,9 @@
+NAMESPACE   NAME                     STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS            VOLUMEATTRIBUTESCLASS   AGE   VOLUMEMODE
+default     hb-vol                   Bound    pvc-3a8c1229-41d3-47e6-a4c9-b95b7286bfb1   2Gi        RWO            mayastor-3              <unset>                 19d   Filesystem
+default     ubuntu-rwx-block         Bound    pvc-996c4594-59a0-44eb-bbac-0e0125c82d46   8Gi        RWX            mayastor-rwx-block      <unset>                 19d   Block
+openebs     data-openebs-etcd-0      Bound    pvc-e6280512-b197-41b3-a5bb-2a101cb0889b   2Gi        RWO            mayastor-etcd-localpv   <unset>                 38d   Filesystem
+openebs     data-openebs-etcd-1      Bound    pvc-a250bc72-404a-4ead-b4ea-2524e40d8d99   2Gi        RWO            mayastor-etcd-localpv   <unset>                 38d   Filesystem
+openebs     data-openebs-etcd-2      Bound    pvc-8fe28703-3841-4815-b7fc-21916e30539d   2Gi        RWO            mayastor-etcd-localpv   <unset>                 38d   Filesystem
+openebs     export-openebs-minio-0   Bound    pvc-7c40c220-8b61-4952-93bf-1e48a5a5ca06   2Gi        RWO            openebs-minio-localpv   <unset>                 38d   Filesystem
+openebs     export-openebs-minio-1   Bound    pvc-59713351-7bcc-457d-86f3-0e48a41d7754   2Gi        RWO            openebs-minio-localpv   <unset>                 38d   Filesystem
+openebs     export-openebs-minio-2   Bound    pvc-cd741e42-bc31-4afe-8252-f6d518bdbe48   2Gi        RWO            openebs-minio-localpv   <unset>                 38d   Filesystem

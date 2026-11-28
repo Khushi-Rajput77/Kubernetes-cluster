@@ -1,0 +1,167 @@
+apiVersion: v1
+items:
+- apiVersion: openebs.io/v1beta3
+  kind: DiskPool
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"openebs.io/v1beta3","kind":"DiskPool","metadata":{"annotations":{},"name":"pool-node-1","namespace":"openebs"},"spec":{"disks":["aio:///dev/disk/by-id/nvme-Amazon_Elastic_Block_Store_vol06f6116d9a7373239"],"node":"ip-172-31-14-250"}}
+    creationTimestamp: "2026-10-21T10:51:09Z"
+    finalizers:
+    - openebs.io/diskpool-protection
+    generation: 2
+    name: pool-node-1
+    namespace: openebs
+    resourceVersion: "238269"
+    uid: 2e3521a1-cd0f-44f8-aa7f-f9938dd2332c
+  spec:
+    clusterSize: null
+    disks:
+    - aio:///dev/disk/by-id/nvme-Amazon_Elastic_Block_Store_vol06f6116d9a7373239
+    encryptionConfig: null
+    maxExpansion: null
+    node: ip-172-31-14-250
+    topology: null
+  status:
+    alertError: Healthy
+    available: 21336424448
+    available_q: 19.9 GiB
+    capacity: 21449670656
+    capacity_q: 20 GiB
+    clusterSize: 4 MiB
+    conditions:
+    - lastTransitionTime: "2026-10-26T19:24:41Z"
+      message: ""
+      observedGeneration: 2
+      reason: Unreachable
+      status: "False"
+      type: PoolReady
+    cr_state: Created
+    diskCapacity: 20 GiB
+    encrypted: false
+    errorInfo:
+      alerts:
+        attention: []
+        critical: []
+        notice: []
+        status: Healthy
+        warning: []
+      ioErrorCount: 0
+      ioStallTransitionCount: 0
+      ioStalled: false
+    maxExpandableSize: 127.8 GiB
+    pool_status: Online
+    status: Online
+    used: 113246208
+    used_q: 108 MiB
+- apiVersion: openebs.io/v1beta3
+  kind: DiskPool
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"openebs.io/v1beta3","kind":"DiskPool","metadata":{"annotations":{},"name":"pool-node-2","namespace":"openebs"},"spec":{"disks":["aio:///dev/disk/by-id/nvme-Amazon_Elastic_Block_Store_vol0af60105b85566336"],"node":"ip-172-31-1-126"}}
+    creationTimestamp: "2026-10-21T10:51:09Z"
+    finalizers:
+    - openebs.io/diskpool-protection
+    generation: 2
+    name: pool-node-2
+    namespace: openebs
+    resourceVersion: "238266"
+    uid: 283a0cde-1022-4d51-a7f2-edfdbdb5799c
+  spec:
+    clusterSize: null
+    disks:
+    - aio:///dev/disk/by-id/nvme-Amazon_Elastic_Block_Store_vol0af60105b85566336
+    encryptionConfig: null
+    maxExpansion: null
+    node: ip-172-31-1-126
+    topology: null
+  status:
+    alertError: Healthy
+    available: 17393778688
+    available_q: 16.2 GiB
+    capacity: 21449670656
+    capacity_q: 20 GiB
+    clusterSize: 4 MiB
+    conditions:
+    - lastTransitionTime: "2026-10-26T19:24:41Z"
+      message: ""
+      observedGeneration: 2
+      reason: Unreachable
+      status: "False"
+      type: PoolReady
+    cr_state: Created
+    diskCapacity: 20 GiB
+    encrypted: false
+    errorInfo:
+      alerts:
+        attention: []
+        critical: []
+        notice: []
+        status: Healthy
+        warning: []
+      ioErrorCount: 0
+      ioStallTransitionCount: 0
+      ioStalled: false
+    maxExpandableSize: 127.8 GiB
+    pool_status: Online
+    status: Online
+    used: 4055891968
+    used_q: 3.8 GiB
+- apiVersion: openebs.io/v1beta3
+  kind: DiskPool
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"openebs.io/v1beta3","kind":"DiskPool","metadata":{"annotations":{},"name":"pool-node-3","namespace":"openebs"},"spec":{"disks":["aio:///dev/disk/by-id/nvme-Amazon_Elastic_Block_Store_vol030833de524f02989"],"node":"ip-172-31-14-149"}}
+    creationTimestamp: "2026-10-21T10:51:09Z"
+    finalizers:
+    - openebs.io/diskpool-protection
+    generation: 2
+    name: pool-node-3
+    namespace: openebs
+    resourceVersion: "238267"
+    uid: 2acd3425-e82e-4f2d-a20a-5309013ba50e
+  spec:
+    clusterSize: null
+    disks:
+    - aio:///dev/disk/by-id/nvme-Amazon_Elastic_Block_Store_vol030833de524f02989
+    encryptionConfig: null
+    maxExpansion: null
+    node: ip-172-31-14-149
+    topology: null
+  status:
+    alertError: Healthy
+    available: 17393778688
+    available_q: 16.2 GiB
+    capacity: 21449670656
+    capacity_q: 20 GiB
+    clusterSize: 4 MiB
+    conditions:
+    - lastTransitionTime: "2026-11-09T06:08:42Z"
+      message: ""
+      observedGeneration: 2
+      reason: NodeIsOffline
+      status: "False"
+      type: PoolReady
+    cr_state: Created
+    diskCapacity: 20 GiB
+    encrypted: false
+    errorInfo:
+      alerts:
+        attention: []
+        critical: []
+        notice: []
+        status: Healthy
+        warning: []
+      ioErrorCount: 0
+      ioStallTransitionCount: 0
+      ioStalled: false
+    maxExpandableSize: 127.8 GiB
+    pool_status: Online
+    status: Online
+    used: 4055891968
+    used_q: 3.8 GiB
+kind: List
+metadata:
+  resourceVersion: ""

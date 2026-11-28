@@ -1,0 +1,5 @@
+NAME                                AGE   STATUS    READY
+virtualmachine.kubevirt.io/vm-rwx   19d   Running   True
+
+NAME                                        AGE   PHASE     IP               NODENAME           READY   LIVE-MIGRATABLE   PAUSED
+virtualmachineinstance.kubevirt.io/vm-rwx   18m   Running   192.168.57.172   ip-172-31-14-149   True    False             

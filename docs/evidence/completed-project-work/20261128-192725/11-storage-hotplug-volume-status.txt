@@ -1,0 +1,3 @@
+Name: cloudinitdisk | Phase:  | Target: vdb | Message: 
+Name: disk0 | Phase:  | Target: vda | Message: 
+Name: hb-vol | Phase: Ready | Target: sda | Message: Successfully attach hotplugged volume hb-vol to VM

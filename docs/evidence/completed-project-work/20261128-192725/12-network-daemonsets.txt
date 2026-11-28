@@ -1,0 +1,2 @@
+dynamic-networks-controller-ds   3         3         3       3            3           <none>                   12m
+kube-multus-ds                   3         3         3       3            3           <none>                   18m

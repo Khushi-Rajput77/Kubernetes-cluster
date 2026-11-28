@@ -1,0 +1,57 @@
+NAMESPACE     NAME                                           READY   STATUS      RESTARTS         AGE     IP               NODE               NOMINATED NODE   READINESS GATES
+cdi           cdi-apiserver-6ccdd65d76-8ktjf                 1/1     Running     3 (3h24m ago)    19d     192.168.211.36   ip-172-31-1-126    <none>           <none>
+cdi           cdi-deployment-54b688b964-pp2qc                1/1     Running     4 (3h24m ago)    19d     192.168.211.54   ip-172-31-1-126    <none>           <none>
+cdi           cdi-operator-7cfb547d46-nkct2                  1/1     Running     5 (3h24m ago)    19d     192.168.224.36   ip-172-31-14-250   <none>           <none>
+cdi           cdi-uploadproxy-6bbbf6c684-bkldz               1/1     Running     3 (3h24m ago)    19d     192.168.211.38   ip-172-31-1-126    <none>           <none>
+default       hp-volume-6jn8p                                1/1     Running     0                18m     192.168.57.173   ip-172-31-14-149   <none>           <none>
+default       node-debugger-ip-172-31-1-126-5tq5d            0/1     Completed   0                21m     172.31.1.126     ip-172-31-1-126    <none>           <none>
+default       node-debugger-ip-172-31-14-149-8st49           0/1     Completed   0                21m     172.31.14.149    ip-172-31-14-149   <none>           <none>
+default       virt-launcher-vm-rwx-6q49b                     2/2     Running     0                18m     192.168.57.172   ip-172-31-14-149   <none>           1/1
+kube-system   calico-kube-controllers-9b54b4c6c-nsccx        1/1     Running     9 (3h24m ago)    41d     192.168.224.44   ip-172-31-14-250   <none>           <none>
+kube-system   calico-node-chms5                              1/1     Running     9 (3h24m ago)    41d     172.31.14.250    ip-172-31-14-250   <none>           <none>
+kube-system   calico-node-lk9st                              1/1     Running     9 (3h23m ago)    40d     172.31.14.149    ip-172-31-14-149   <none>           <none>
+kube-system   calico-node-tb6dp                              1/1     Running     8 (3h24m ago)    40d     172.31.1.126     ip-172-31-1-126    <none>           <none>
+kube-system   coredns-674b8bbfcf-6h6c7                       1/1     Running     9 (3h24m ago)    41d     192.168.224.47   ip-172-31-14-250   <none>           <none>
+kube-system   coredns-674b8bbfcf-bjxxl                       1/1     Running     9 (3h24m ago)    41d     192.168.224.26   ip-172-31-14-250   <none>           <none>
+kube-system   dynamic-networks-controller-ds-97fmt           1/1     Running     0                12m     192.168.224.62   ip-172-31-14-250   <none>           <none>
+kube-system   dynamic-networks-controller-ds-w4z6b           1/1     Running     0                12m     192.168.57.176   ip-172-31-14-149   <none>           <none>
+kube-system   dynamic-networks-controller-ds-xr8qr           1/1     Running     0                12m     192.168.211.52   ip-172-31-1-126    <none>           <none>
+kube-system   etcd-ip-172-31-14-250                          1/1     Running     10 (3h24m ago)   41d     172.31.14.250    ip-172-31-14-250   <none>           <none>
+kube-system   kube-apiserver-ip-172-31-14-250                1/1     Running     10 (3h24m ago)   41d     172.31.14.250    ip-172-31-14-250   <none>           <none>
+kube-system   kube-controller-manager-ip-172-31-14-250       1/1     Running     10 (3h24m ago)   41d     172.31.14.250    ip-172-31-14-250   <none>           <none>
+kube-system   kube-multus-ds-42m56                           1/1     Running     0                18m     172.31.14.149    ip-172-31-14-149   <none>           <none>
+kube-system   kube-multus-ds-lqrb2                           1/1     Running     0                18m     172.31.14.250    ip-172-31-14-250   <none>           <none>
+kube-system   kube-multus-ds-wzr4h                           1/1     Running     0                18m     172.31.1.126     ip-172-31-1-126    <none>           <none>
+kube-system   kube-proxy-htrxx                               1/1     Running     9 (3h24m ago)    41d     172.31.14.250    ip-172-31-14-250   <none>           <none>
+kube-system   kube-proxy-pf5r7                               1/1     Running     9 (3h23m ago)    40d     172.31.14.149    ip-172-31-14-149   <none>           <none>
+kube-system   kube-proxy-zt484                               1/1     Running     8 (3h24m ago)    40d     172.31.1.126     ip-172-31-1-126    <none>           <none>
+kube-system   kube-scheduler-ip-172-31-14-250                1/1     Running     10 (3h24m ago)   41d     172.31.14.250    ip-172-31-14-250   <none>           <none>
+kubevirt      virt-api-5bcdf88c88-rqrs6                      1/1     Running     2 (3h24m ago)    35h     192.168.224.42   ip-172-31-14-250   <none>           <none>
+kubevirt      virt-api-5bcdf88c88-z8wgz                      1/1     Running     3 (3h24m ago)    19d     192.168.224.46   ip-172-31-14-250   <none>           <none>
+kubevirt      virt-controller-695948cb54-2cmp8               1/1     Running     9 (3h24m ago)    40d     192.168.224.41   ip-172-31-14-250   <none>           <none>
+kubevirt      virt-controller-695948cb54-rdzgp               1/1     Running     9 (3h24m ago)    40d     192.168.224.48   ip-172-31-14-250   <none>           <none>
+kubevirt      virt-handler-975vv                             1/1     Running     8 (3h24m ago)    40d     192.168.224.17   ip-172-31-14-250   <none>           <none>
+kubevirt      virt-handler-bcrbk                             1/1     Running     8 (3h24m ago)    40d     192.168.211.55   ip-172-31-1-126    <none>           <none>
+kubevirt      virt-handler-mhl6c                             1/1     Running     4 (3h23m ago)    19d     192.168.57.150   ip-172-31-14-149   <none>           <none>
+kubevirt      virt-operator-7ffcc976cd-nj5z5                 1/1     Running     8 (3h24m ago)    40d     192.168.224.21   ip-172-31-14-250   <none>           <none>
+kubevirt      virt-operator-7ffcc976cd-th956                 1/1     Running     8 (3h24m ago)    40d     192.168.224.18   ip-172-31-14-250   <none>           <none>
+openebs       openebs-agent-core-7bb979bd94-4ktzk            2/2     Running     2 (3h24m ago)    15h     192.168.211.48   ip-172-31-1-126    <none>           <none>
+openebs       openebs-agent-ha-node-g5hlj                    1/1     Running     4 (3h23m ago)    19d     172.31.14.149    ip-172-31-14-149   <none>           <none>
+openebs       openebs-agent-ha-node-n4zcd                    1/1     Running     7 (3h24m ago)    38d     172.31.14.250    ip-172-31-14-250   <none>           <none>
+openebs       openebs-agent-ha-node-w5lfz                    1/1     Running     7 (3h24m ago)    38d     172.31.1.126     ip-172-31-1-126    <none>           <none>
+openebs       openebs-api-rest-5b57d7d88d-qjnt5              1/1     Running     0                3h23m   192.168.224.54   ip-172-31-14-250   <none>           <none>
+openebs       openebs-csi-controller-6954c6bd6-hprk8         6/6     Running     6 (3h24m ago)    15h     172.31.1.126     ip-172-31-1-126    <none>           <none>
+openebs       openebs-csi-node-pnf7c                         2/2     Running     16 (3h24m ago)   38d     172.31.14.250    ip-172-31-14-250   <none>           <none>
+openebs       openebs-csi-node-wc29b                         2/2     Running     24 (3h23m ago)   38d     172.31.1.126     ip-172-31-1-126    <none>           <none>
+openebs       openebs-csi-node-xtt49                         2/2     Running     18 (3h23m ago)   19d     172.31.14.149    ip-172-31-14-149   <none>           <none>
+openebs       openebs-etcd-0                                 1/1     Running     5 (3h23m ago)    19d     192.168.57.149   ip-172-31-14-149   <none>           <none>
+openebs       openebs-etcd-1                                 0/1     Pending     0                18m     <none>           <none>             <none>           <none>
+openebs       openebs-etcd-2                                 1/1     Running     4 (3h24m ago)    19d     192.168.211.42   ip-172-31-1-126    <none>           <none>
+openebs       openebs-io-engine-hq889                        2/2     Running     8 (3h23m ago)    19d     172.31.14.149    ip-172-31-14-149   <none>           <none>
+openebs       openebs-io-engine-kfqjp                        2/2     Running     14 (3h24m ago)   38d     172.31.1.126     ip-172-31-1-126    <none>           <none>
+openebs       openebs-io-engine-npbw2                        2/2     Running     14 (3h24m ago)   38d     172.31.14.250    ip-172-31-14-250   <none>           <none>
+openebs       openebs-localpv-provisioner-5df4b6bc5b-m9xf4   1/1     Running     1 (3h24m ago)    15h     192.168.211.56   ip-172-31-1-126    <none>           <none>
+openebs       openebs-nats-0                                 3/3     Running     12 (3h24m ago)   19d     192.168.211.37   ip-172-31-1-126    <none>           <none>
+openebs       openebs-nats-1                                 3/3     Running     12 (3h23m ago)   19d     192.168.57.163   ip-172-31-14-149   <none>           <none>
+openebs       openebs-nats-2                                 3/3     Running     22 (3h24m ago)   38d     192.168.224.38   ip-172-31-14-250   <none>           <none>
+openebs       openebs-operator-diskpool-bf65bb688-l289h      1/1     Running     0                3h23m   192.168.224.60   ip-172-31-14-250   <none>           <none>

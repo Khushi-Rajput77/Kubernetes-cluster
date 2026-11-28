@@ -1,0 +1,181 @@
+apiVersion: v1
+items:
+- allowVolumeExpansion: true
+  apiVersion: storage.k8s.io/v1
+  kind: StorageClass
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"allowVolumeExpansion":true,"apiVersion":"storage.k8s.io/v1","kind":"StorageClass","metadata":{"annotations":{},"name":"mayastor-1"},"parameters":{"protocol":"nvmf","repl":"1","thin":"true"},"provisioner":"io.openebs.csi-mayastor"}
+    creationTimestamp: "2026-10-26T19:24:51Z"
+    name: mayastor-1
+    resourceVersion: "58349"
+    uid: af713a33-bd65-4539-bc83-d412e32fd4a9
+  parameters:
+    protocol: nvmf
+    repl: "1"
+    thin: "true"
+  provisioner: io.openebs.csi-mayastor
+  reclaimPolicy: Delete
+  volumeBindingMode: Immediate
+- allowVolumeExpansion: true
+  apiVersion: storage.k8s.io/v1
+  kind: StorageClass
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"allowVolumeExpansion":true,"apiVersion":"storage.k8s.io/v1","kind":"StorageClass","metadata":{"annotations":{},"name":"mayastor-2"},"parameters":{"protocol":"nvmf","repl":"2","thin":"true"},"provisioner":"io.openebs.csi-mayastor"}
+    creationTimestamp: "2026-10-26T19:24:51Z"
+    name: mayastor-2
+    resourceVersion: "58350"
+    uid: d40a4a1e-eb52-4724-a597-d73dc40396b2
+  parameters:
+    protocol: nvmf
+    repl: "2"
+    thin: "true"
+  provisioner: io.openebs.csi-mayastor
+  reclaimPolicy: Delete
+  volumeBindingMode: Immediate
+- allowVolumeExpansion: true
+  apiVersion: storage.k8s.io/v1
+  kind: StorageClass
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"allowVolumeExpansion":true,"apiVersion":"storage.k8s.io/v1","kind":"StorageClass","metadata":{"annotations":{},"name":"mayastor-3"},"parameters":{"protocol":"nvmf","repl":"3","thin":"true"},"provisioner":"io.openebs.csi-mayastor"}
+    creationTimestamp: "2026-10-26T19:24:51Z"
+    name: mayastor-3
+    resourceVersion: "58355"
+    uid: 861f737b-493e-4a2f-ab35-a14bb9097334
+  parameters:
+    protocol: nvmf
+    repl: "3"
+    thin: "true"
+  provisioner: io.openebs.csi-mayastor
+  reclaimPolicy: Delete
+  volumeBindingMode: Immediate
+- apiVersion: storage.k8s.io/v1
+  kind: StorageClass
+  metadata:
+    annotations:
+      cas.openebs.io/config: |
+        - name: StorageType
+          value: "hostpath"
+        - name: BasePath
+          value: "/var/local/openebs/localpv-hostpath/etcd"
+      meta.helm.sh/release-name: openebs
+      meta.helm.sh/release-namespace: openebs
+      openebs.io/cas-type: local
+    creationTimestamp: "2026-10-21T09:15:57Z"
+    labels:
+      app.kubernetes.io/managed-by: Helm
+    name: mayastor-etcd-localpv
+    resourceVersion: "26770"
+    uid: fac912b1-38d3-4fa3-964f-ae008d3ac59e
+  provisioner: openebs.io/local
+  reclaimPolicy: Delete
+  volumeBindingMode: WaitForFirstConsumer
+- allowVolumeExpansion: true
+  apiVersion: storage.k8s.io/v1
+  kind: StorageClass
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"allowVolumeExpansion":true,"apiVersion":"storage.k8s.io/v1","kind":"StorageClass","metadata":{"annotations":{},"name":"mayastor-rwx-block"},"parameters":{"protocol":"nvmf","repl":"2","rwxBlock":"true","thin":"true"},"provisioner":"io.openebs.csi-mayastor","reclaimPolicy":"Delete","volumeBindingMode":"Immediate"}
+    creationTimestamp: "2026-11-09T13:28:28Z"
+    name: mayastor-rwx-block
+    resourceVersion: "120645"
+    uid: 056e336d-08b4-417c-869e-7ea9498e7781
+  parameters:
+    protocol: nvmf
+    repl: "2"
+    rwxBlock: "true"
+    thin: "true"
+  provisioner: io.openebs.csi-mayastor
+  reclaimPolicy: Delete
+  volumeBindingMode: Immediate
+- apiVersion: storage.k8s.io/v1
+  kind: StorageClass
+  metadata:
+    annotations:
+      cas.openebs.io/config: |
+        - name: StorageType
+          value: "hostpath"
+        - name: BasePath
+          value: "/var/openebs/local"
+      meta.helm.sh/release-name: openebs
+      meta.helm.sh/release-namespace: openebs
+      openebs.io/cas-type: local
+    creationTimestamp: "2026-10-21T09:15:57Z"
+    labels:
+      app.kubernetes.io/managed-by: Helm
+    name: openebs-hostpath
+    resourceVersion: "26769"
+    uid: fa576ac4-a85e-49a2-b00e-0d92a9922aed
+  provisioner: openebs.io/local
+  reclaimPolicy: Delete
+  volumeBindingMode: WaitForFirstConsumer
+- apiVersion: storage.k8s.io/v1
+  kind: StorageClass
+  metadata:
+    annotations:
+      cas.openebs.io/config: |
+        - name: StorageType
+          value: "hostpath"
+        - name: BasePath
+          value: "/var/local/openebs/localpv-hostpath/loki"
+      meta.helm.sh/release-name: openebs
+      meta.helm.sh/release-namespace: openebs
+      openebs.io/cas-type: local
+    creationTimestamp: "2026-10-21T09:58:09Z"
+    labels:
+      app.kubernetes.io/managed-by: Helm
+    name: openebs-loki-localpv
+    resourceVersion: "38821"
+    uid: bfd45252-769d-4566-b482-8c82831973ff
+  provisioner: openebs.io/local
+  reclaimPolicy: Delete
+  volumeBindingMode: WaitForFirstConsumer
+- apiVersion: storage.k8s.io/v1
+  kind: StorageClass
+  metadata:
+    annotations:
+      cas.openebs.io/config: |
+        - name: StorageType
+          value: "hostpath"
+        - name: BasePath
+          value: "/var/local/openebs/localpv-hostpath/minio"
+      meta.helm.sh/release-name: openebs
+      meta.helm.sh/release-namespace: openebs
+      openebs.io/cas-type: local
+    creationTimestamp: "2026-10-21T09:58:09Z"
+    labels:
+      app.kubernetes.io/managed-by: Helm
+    name: openebs-minio-localpv
+    resourceVersion: "38822"
+    uid: 740a5fc2-3169-4dc3-8880-790537044f2e
+  provisioner: openebs.io/local
+  reclaimPolicy: Delete
+  volumeBindingMode: WaitForFirstConsumer
+- allowVolumeExpansion: true
+  apiVersion: storage.k8s.io/v1
+  kind: StorageClass
+  metadata:
+    annotations:
+      meta.helm.sh/release-name: openebs
+      meta.helm.sh/release-namespace: openebs
+    creationTimestamp: "2026-10-21T09:15:57Z"
+    labels:
+      app.kubernetes.io/managed-by: Helm
+    name: openebs-single-replica
+    resourceVersion: "26774"
+    uid: 589631ae-685d-43ec-8556-6d5d69df73b6
+  parameters:
+    protocol: nvmf
+    repl: "1"
+  provisioner: io.openebs.csi-mayastor
+  reclaimPolicy: Delete
+  volumeBindingMode: Immediate
+kind: List
+metadata:
+  resourceVersion: ""

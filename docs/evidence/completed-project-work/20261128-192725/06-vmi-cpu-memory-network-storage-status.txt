@@ -1,0 +1,12 @@
+
+CPU topology: {"cores":1,"sockets":2}
+
+
+Guest memory: {"guestAtBoot":"2Gi","guestCurrent":"2Gi","guestRequested":"2Gi"}
+
+
+Interfaces: [{"infoSource":"domain","ipAddress":"192.168.57.172","ipAddresses":["192.168.57.172"],"linkState":"up","mac":"56:39:a2:ba:31:f0","name":"default","podInterfaceName":"eth0","queueCount":1},{"infoSource":"domain, multus-status","ipAddress":"10.250.0.10","ipAddresses":["10.250.0.10"],"linkState":"up","mac":"de:d8:a8:49:3c:1d","name":"secondary","podInterfaceName":"podc0f69e19ba2","queueCount":1}]
+
+
+Volume status: [{"name":"cloudinitdisk","size":1048576,"target":"vdb"},{"name":"disk0","persistentVolumeClaimInfo":{"accessModes":["ReadWriteMany"],"capacity":{"storage":"8Gi"},"claimName":"ubuntu-rwx-block","filesystemOverhead":"0","requests":{"storage":"8589934592"},"volumeMode":"Block"},"target":"vda"},{"hotplugVolume":{"attachPodName":"hp-volume-6jn8p","attachPodUID":"79a95de7-a6d3-4b16-b133-92033b7e34cf"},"message":"Successfully attach hotplugged volume hb-vol to VM","name":"hb-vol","persistentVolumeClaimInfo":{"accessModes":["ReadWriteOnce"],"capacity":{"storage":"2Gi"},"claimName":"hb-vol","filesystemOverhead":"0.06","requests":{"storage":"2Gi"},"volumeMode":"Filesystem"},"phase":"Ready","reason":"VolumeReady","target":"sda"}]
+

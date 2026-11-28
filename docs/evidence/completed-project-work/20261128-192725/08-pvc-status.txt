@@ -1,0 +1,3 @@
+NAME               STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS         VOLUMEATTRIBUTESCLASS   AGE   VOLUMEMODE
+hb-vol             Bound    pvc-3a8c1229-41d3-47e6-a4c9-b95b7286bfb1   2Gi        RWO            mayastor-3           <unset>                 19d   Filesystem
+ubuntu-rwx-block   Bound    pvc-996c4594-59a0-44eb-bbac-0e0125c82d46   8Gi        RWX            mayastor-rwx-block   <unset>                 19d   Block

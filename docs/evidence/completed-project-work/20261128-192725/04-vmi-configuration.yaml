@@ -1,0 +1,202 @@
+apiVersion: kubevirt.io/v1
+kind: VirtualMachineInstance
+metadata:
+  annotations:
+    kubevirt.io/latest-observed-api-version: v1
+    kubevirt.io/pci-topology-version: v3
+    kubevirt.io/storage-observed-api-version: v1
+    kubevirt.io/vm-generation: "12"
+  creationTimestamp: "2026-11-28T19:08:51Z"
+  finalizers:
+  - kubevirt.io/virtualMachineControllerFinalize
+  - kubevirt.io/foregroundDeleteVirtualMachine
+  generation: 15
+  labels:
+    kubevirt.io/domain: vm-rwx
+    kubevirt.io/nodeName: ip-172-31-14-149
+  name: vm-rwx
+  namespace: default
+  ownerReferences:
+  - apiVersion: kubevirt.io/v1
+    blockOwnerDeletion: true
+    controller: true
+    kind: VirtualMachine
+    name: vm-rwx
+    uid: 5116c946-299a-47f0-ac7f-15d84b5892e9
+  resourceVersion: "256014"
+  uid: 1f229038-b120-4029-8f2e-440b9a2695b0
+spec:
+  accessCredentials:
+  - sshPublicKey:
+      propagationMethod:
+        noCloud: {}
+      source:
+        secret:
+          secretName: vm-rwx-ssh-key
+  architecture: amd64
+  domain:
+    cpu:
+      cores: 1
+      maxSockets: 2
+      model: host-model
+      sockets: 2
+    devices:
+      disks:
+      - disk:
+          bus: virtio
+        name: disk0
+      - disk:
+          bus: virtio
+        name: cloudinitdisk
+      - disk:
+          bus: scsi
+        name: hb-vol
+        serial: mayastor-hb-vol
+      interfaces:
+      - masquerade: {}
+        name: default
+      - bridge: {}
+        model: virtio
+        name: secondary
+    features:
+      acpi:
+        enabled: true
+    firmware:
+      serial: ef54ceb4-89ab-4c00-a17a-54f31e0282e6
+      uuid: ffacd9ef-7ad6-4abc-9560-ea88fa4385f1
+    machine:
+      type: q35
+    memory:
+      guest: 2Gi
+      maxGuest: 2Gi
+    resources:
+      requests:
+        memory: 1024M
+  evictionStrategy: LiveMigrate
+  networks:
+  - name: default
+    pod: {}
+  - multus:
+      networkName: default/vm-secondary-net
+    name: secondary
+  nodeSelector:
+    workload: vm
+  terminationGracePeriodSeconds: 30
+  volumes:
+  - name: disk0
+    persistentVolumeClaim:
+      claimName: ubuntu-rwx-block
+  - cloudInitNoCloud:
+      userData: |
+        #cloud-config
+    name: cloudinitdisk
+  - name: hb-vol
+    persistentVolumeClaim:
+      claimName: hb-vol
+      hotpluggable: true
+status:
+  activePods:
+    00fad218-1de6-4af8-b6aa-891ff78a144a: ip-172-31-14-149
+  conditions:
+  - lastProbeTime: null
+    lastTransitionTime: "2026-11-28T19:09:03Z"
+    status: "True"
+    type: Ready
+  - lastProbeTime: null
+    lastTransitionTime: null
+    message: All of the VMI's DVs are bound and ready
+    reason: AllDVsReady
+    status: "True"
+    type: DataVolumesReady
+  - lastProbeTime: null
+    lastTransitionTime: null
+    message: 'cannot migrate VMI: PVC hb-vol is not shared, live migration requires
+      that all PVCs must be shared (using ReadWriteMany access mode)'
+    reason: DisksNotLiveMigratable
+    status: "False"
+    type: LiveMigratable
+  - lastProbeTime: null
+    lastTransitionTime: null
+    status: "True"
+    type: StorageLiveMigratable
+  currentCPUTopology:
+    cores: 1
+    sockets: 2
+  guestOSInfo: {}
+  interfaces:
+  - infoSource: domain
+    ipAddress: 192.168.57.172
+    ipAddresses:
+    - 192.168.57.172
+    linkState: up
+    mac: 56:39:a2:ba:31:f0
+    name: default
+    podInterfaceName: eth0
+    queueCount: 1
+  - infoSource: domain, multus-status
+    ipAddress: 10.250.0.10
+    ipAddresses:
+    - 10.250.0.10
+    linkState: up
+    mac: de:d8:a8:49:3c:1d
+    name: secondary
+    podInterfaceName: podc0f69e19ba2
+    queueCount: 1
+  launcherContainerImageVersion: quay.io/kubevirt/virt-launcher:v1.8.3
+  machine:
+    type: pc-q35-rhel9.8.0
+  memory:
+    guestAtBoot: 2Gi
+    guestCurrent: 2Gi
+    guestRequested: 2Gi
+  migrationMethod: BlockMigration
+  migrationTransport: Unix
+  nodeName: ip-172-31-14-149
+  phase: Running
+  phaseTransitionTimestamps:
+  - phase: Pending
+    phaseTransitionTimestamp: "2026-11-28T19:08:51Z"
+  - phase: Scheduling
+    phaseTransitionTimestamp: "2026-11-28T19:08:51Z"
+  - phase: Scheduled
+    phaseTransitionTimestamp: "2026-11-28T19:09:03Z"
+  - phase: Running
+    phaseTransitionTimestamp: "2026-11-28T19:09:12Z"
+  qosClass: Burstable
+  runtimeUser: 107
+  selinuxContext: none
+  virtualMachineRevisionName: revision-start-vm-5116c946-299a-47f0-ac7f-15d84b5892e9-12
+  volumeStatus:
+  - name: cloudinitdisk
+    size: 1048576
+    target: vdb
+  - name: disk0
+    persistentVolumeClaimInfo:
+      accessModes:
+      - ReadWriteMany
+      capacity:
+        storage: 8Gi
+      claimName: ubuntu-rwx-block
+      filesystemOverhead: "0"
+      requests:
+        storage: "8589934592"
+      volumeMode: Block
+    target: vda
+  - hotplugVolume:
+      attachPodName: hp-volume-6jn8p
+      attachPodUID: 79a95de7-a6d3-4b16-b133-92033b7e34cf
+    message: Successfully attach hotplugged volume hb-vol to VM
+    name: hb-vol
+    persistentVolumeClaimInfo:
+      accessModes:
+      - ReadWriteOnce
+      capacity:
+        storage: 2Gi
+      claimName: hb-vol
+      filesystemOverhead: "0.06"
+      requests:
+        storage: 2Gi
+      volumeMode: Filesystem
+    phase: Ready
+    reason: VolumeReady
+    target: sda

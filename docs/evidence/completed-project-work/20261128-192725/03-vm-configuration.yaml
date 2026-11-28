@@ -1,0 +1,130 @@
+apiVersion: kubevirt.io/v1
+kind: VirtualMachine
+metadata:
+  annotations:
+    kubectl.kubernetes.io/last-applied-configuration: |
+      {"apiVersion":"kubevirt.io/v1","kind":"VirtualMachine","metadata":{"annotations":{},"name":"vm-rwx","namespace":"default"},"spec":{"runStrategy":"Always","template":{"metadata":{"labels":{"kubevirt.io/domain":"vm-rwx"}},"spec":{"domain":{"cpu":{"cores":1},"devices":{"disks":[{"disk":{"bus":"virtio"},"name":"disk0"}],"interfaces":[{"masquerade":{},"name":"default"}]},"machine":{"type":"q35"},"resources":{"requests":{"memory":"1024M"}}},"evictionStrategy":"LiveMigrate","networks":[{"name":"default","pod":{}}],"nodeSelector":{"workload":"vm"},"terminationGracePeriodSeconds":30,"volumes":[{"name":"disk0","persistentVolumeClaim":{"claimName":"ubuntu-rwx-block"}}]}}}}
+    kubevirt.io/latest-observed-api-version: v1
+    kubevirt.io/storage-observed-api-version: v1
+  creationTimestamp: "2026-11-09T13:34:13Z"
+  finalizers:
+  - kubevirt.io/virtualMachineControllerFinalize
+  generation: 13
+  name: vm-rwx
+  namespace: default
+  resourceVersion: "256011"
+  uid: 5116c946-299a-47f0-ac7f-15d84b5892e9
+spec:
+  runStrategy: Always
+  template:
+    metadata:
+      annotations:
+        kubevirt.io/pci-topology-version: v3
+      labels:
+        kubevirt.io/domain: vm-rwx
+    spec:
+      accessCredentials:
+      - sshPublicKey:
+          propagationMethod:
+            noCloud: {}
+          source:
+            secret:
+              secretName: vm-rwx-ssh-key
+      architecture: amd64
+      domain:
+        cpu:
+          cores: 1
+          maxSockets: 2
+          sockets: 2
+        devices:
+          disks:
+          - disk:
+              bus: virtio
+            name: disk0
+          - disk:
+              bus: virtio
+            name: cloudinitdisk
+          - disk:
+              bus: scsi
+            name: hb-vol
+            serial: mayastor-hb-vol
+          interfaces:
+          - masquerade: {}
+            name: default
+          - bridge: {}
+            model: virtio
+            name: secondary
+        firmware:
+          serial: ef54ceb4-89ab-4c00-a17a-54f31e0282e6
+          uuid: ffacd9ef-7ad6-4abc-9560-ea88fa4385f1
+        machine:
+          type: q35
+        memory:
+          guest: 2Gi
+          maxGuest: 2Gi
+        resources:
+          requests:
+            memory: 1024M
+      evictionStrategy: LiveMigrate
+      networks:
+      - name: default
+        pod: {}
+      - multus:
+          networkName: default/vm-secondary-net
+        name: secondary
+      nodeSelector:
+        workload: vm
+      terminationGracePeriodSeconds: 30
+      volumes:
+      - name: disk0
+        persistentVolumeClaim:
+          claimName: ubuntu-rwx-block
+      - cloudInitNoCloud:
+          userData: |
+            #cloud-config
+        name: cloudinitdisk
+      - name: hb-vol
+        persistentVolumeClaim:
+          claimName: hb-vol
+          hotpluggable: true
+status:
+  conditions:
+  - lastProbeTime: null
+    lastTransitionTime: "2026-11-28T19:09:03Z"
+    status: "True"
+    type: Ready
+  - lastProbeTime: null
+    lastTransitionTime: null
+    message: All of the VMI's DVs are bound and ready
+    reason: AllDVsReady
+    status: "True"
+    type: DataVolumesReady
+  - lastProbeTime: null
+    lastTransitionTime: null
+    message: 'cannot migrate VMI: PVC hb-vol is not shared, live migration requires
+      that all PVCs must be shared (using ReadWriteMany access mode)'
+    reason: DisksNotLiveMigratable
+    status: "False"
+    type: LiveMigratable
+  - lastProbeTime: null
+    lastTransitionTime: null
+    status: "True"
+    type: StorageLiveMigratable
+  created: true
+  desiredGeneration: 13
+  observedGeneration: 12
+  printableStatus: Running
+  ready: true
+  runStrategy: Always
+  volumeSnapshotStatuses:
+  - enabled: false
+    name: disk0
+    reason: 'No VolumeSnapshotClass: Volume snapshots are not configured for this
+      StorageClass [mayastor-rwx-block] [disk0]'
+  - enabled: false
+    name: cloudinitdisk
+    reason: Snapshot is not supported for this volumeSource type [cloudinitdisk]
+  - enabled: false
+    name: hb-vol
+    reason: 'No VolumeSnapshotClass: Volume snapshots are not configured for this
+      StorageClass [mayastor-3] [hb-vol]'

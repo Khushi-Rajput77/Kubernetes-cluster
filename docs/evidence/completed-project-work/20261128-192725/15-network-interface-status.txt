@@ -1,0 +1,2 @@
+Name: default | IP: 192.168.57.172 | MAC: 56:39:a2:ba:31:f0
+Name: secondary | IP: 10.250.0.10 | MAC: de:d8:a8:49:3c:1d
