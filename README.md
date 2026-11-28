@@ -273,8 +273,4 @@ The project demonstrated:
 
 The project provided practical experience in Kubernetes administration, cloud infrastructure, virtualization, distributed storage, VM migration and dynamic resource management.
 
-**Project implementation: Completed.**
 
-## GitHub Repository
-
-[Khushi-Rajput77/Kubernetes-cluster](https://github.com/Khushi-Rajput77/Kubernetes-cluster)
